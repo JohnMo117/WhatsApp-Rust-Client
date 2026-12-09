@@ -1,0 +1,11 @@
+{
+  "identifier": "default",
+  "description": "Default desktop capability for WhatsApp Rust",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-focus",
+    "core:window:allow-unminimize",
+    "core:window:allow-show"
+  ]
+}

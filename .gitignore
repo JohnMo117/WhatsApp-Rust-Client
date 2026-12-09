@@ -1,0 +1,16 @@
+/target
+/data
+/web-ui/node_modules
+/web-ui/dist
+
+# Local databases & session stores
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
