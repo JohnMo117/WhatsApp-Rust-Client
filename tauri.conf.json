@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "identifier": "com.whatsapprust.client",
   "build": {
-    "beforeDevCommand": "pnpm dev",
+    "beforeDevCommand": "pnpm --dir web-ui dev",
     "devUrl": "http://127.0.0.1:5173",
-    "beforeBuildCommand": "pnpm build",
+    "beforeBuildCommand": "pnpm --dir web-ui build",
     "frontendDist": "./web-ui/dist"
   },
   "app": {
